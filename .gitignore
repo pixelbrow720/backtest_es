@@ -1,0 +1,46 @@
+# Data (too large for git; user supplies separately)
+data/tbbo
+data/tbbo/
+data/tbbo*.rar
+data/*.parquet
+data/*.csv
+data/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Backtest artifacts
+artifacts/cache/
+artifacts/runs/
+artifacts/*.parquet
+artifacts/*.feather
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Validation artifacts (allow only the committed sample run)
+artifacts/*
+!artifacts/sample_2020/
+!artifacts/sample_2020/**
+
+# Pytest
+.pytest_cache/
+
+# Numba cache
+__pycache__/
+*.nbc
+*.nbi

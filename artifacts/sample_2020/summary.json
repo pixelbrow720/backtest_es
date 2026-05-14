@@ -1,0 +1,202 @@
+{
+  "summary": {
+    "total_trading_days": 135,
+    "total_trades": 244,
+    "win_rate": 0.3975409836065574,
+    "profit_factor": 1.3764172335600906,
+    "net_pnl": 1452.5,
+    "max_drawdown_daily": -1832.5,
+    "max_drawdown_intraday": -117.5,
+    "average_win": 54.75515463917526,
+    "average_loss": -27.5625,
+    "largest_win": 395.0,
+    "largest_loss": -31.25,
+    "average_trade_duration_min": 50.299215763046455,
+    "sharpe_ratio": 2.222953707086084,
+    "calmar_ratio": 0.7926330150068213,
+    "expectancy": 5.952868852459017
+  },
+  "per_scenario": [
+    {
+      "scenario": 1,
+      "n_trades": 3,
+      "win_rate": 0.3333333333333333,
+      "avg_pnl": -2.0833333333333335,
+      "profit_factor": 0.8888888888888888,
+      "net_pnl": -6.25
+    },
+    {
+      "scenario": 2,
+      "n_trades": 1,
+      "win_rate": 0.0,
+      "avg_pnl": -27.5,
+      "profit_factor": 0.0,
+      "net_pnl": -27.5
+    },
+    {
+      "scenario": 3,
+      "n_trades": 216,
+      "win_rate": 0.4027777777777778,
+      "avg_pnl": 7.274305555555555,
+      "profit_factor": 1.4676339285714286,
+      "net_pnl": 1571.25
+    },
+    {
+      "scenario": 4,
+      "n_trades": 19,
+      "win_rate": 0.3157894736842105,
+      "avg_pnl": -5.4605263157894735,
+      "profit_factor": 0.710801393728223,
+      "net_pnl": -103.75
+    },
+    {
+      "scenario": 5,
+      "n_trades": 5,
+      "win_rate": 0.6,
+      "avg_pnl": 3.75,
+      "profit_factor": 1.3333333333333333,
+      "net_pnl": 18.75
+    }
+  ],
+  "monthly": [
+    {
+      "year_month": "2020-05",
+      "trades": 18,
+      "wins": 4,
+      "win_rate": 0.2222222222222222,
+      "net_pnl": -172.5,
+      "locked_days": 0,
+      "cap_days": 0
+    },
+    {
+      "year_month": "2020-06",
+      "trades": 37,
+      "wins": 18,
+      "win_rate": 0.4864864864864865,
+      "net_pnl": 995.0,
+      "locked_days": 0,
+      "cap_days": 0
+    },
+    {
+      "year_month": "2020-07",
+      "trades": 36,
+      "wins": 17,
+      "win_rate": 0.4722222222222222,
+      "net_pnl": 202.5,
+      "locked_days": 0,
+      "cap_days": 0
+    },
+    {
+      "year_month": "2020-08",
+      "trades": 23,
+      "wins": 10,
+      "win_rate": 0.43478260869565216,
+      "net_pnl": 57.5,
+      "locked_days": 0,
+      "cap_days": 0
+    },
+    {
+      "year_month": "2020-09",
+      "trades": 38,
+      "wins": 13,
+      "win_rate": 0.34210526315789475,
+      "net_pnl": 248.75,
+      "locked_days": 0,
+      "cap_days": 0
+    },
+    {
+      "year_month": "2020-10",
+      "trades": 32,
+      "wins": 17,
+      "win_rate": 0.53125,
+      "net_pnl": 416.25,
+      "locked_days": 0,
+      "cap_days": 0
+    },
+    {
+      "year_month": "2020-11",
+      "trades": 27,
+      "wins": 8,
+      "win_rate": 0.2962962962962963,
+      "net_pnl": -53.75,
+      "locked_days": 0,
+      "cap_days": 0
+    },
+    {
+      "year_month": "2020-12",
+      "trades": 33,
+      "wins": 10,
+      "win_rate": 0.30303030303030304,
+      "net_pnl": -241.25,
+      "locked_days": 0,
+      "cap_days": 0
+    }
+  ],
+  "walk_forward": [
+    {
+      "period": 1,
+      "start": "2020-05-14",
+      "end": "2020-06-29",
+      "n_days": 27,
+      "n_trades": 54,
+      "win_rate": 0.3888888888888889,
+      "net_pnl": 776.25,
+      "profit_factor": 1.9065693430656934,
+      "expectancy": 14.375
+    },
+    {
+      "period": 2,
+      "start": "2020-06-30",
+      "end": "2020-08-12",
+      "n_days": 27,
+      "n_trades": 46,
+      "win_rate": 0.5434782608695652,
+      "net_pnl": 456.25,
+      "profit_factor": 1.7749469214437368,
+      "expectancy": 9.918478260869565
+    },
+    {
+      "period": 3,
+      "start": "2020-08-13",
+      "end": "2020-10-01",
+      "n_days": 27,
+      "n_trades": 53,
+      "win_rate": 0.3018867924528302,
+      "net_pnl": 71.25,
+      "profit_factor": 1.0798319327731092,
+      "expectancy": 1.3443396226415094
+    },
+    {
+      "period": 4,
+      "start": "2020-10-02",
+      "end": "2020-11-17",
+      "n_days": 27,
+      "n_trades": 44,
+      "win_rate": 0.5227272727272727,
+      "net_pnl": 670.0,
+      "profit_factor": 2.152688172043011,
+      "expectancy": 15.227272727272727
+    },
+    {
+      "period": 5,
+      "start": "2020-11-18",
+      "end": "2020-12-31",
+      "n_days": 27,
+      "n_trades": 47,
+      "win_rate": 0.2553191489361702,
+      "net_pnl": -521.25,
+      "profit_factor": 0.4454787234042553,
+      "expectancy": -11.090425531914894
+    }
+  ],
+  "account": {
+    "starting_equity": 25000.0,
+    "final_equity": 24826.25,
+    "phase": "FUNDED",
+    "eval_pass_date": "2020-10-16",
+    "breach_date": null,
+    "winning_days": 3,
+    "withdrawal_count": 0,
+    "total_withdrawn": 0.0
+  }
+}
